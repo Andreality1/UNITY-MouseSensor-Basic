@@ -334,22 +334,61 @@ MonoBehaviour:
   m_GameObject: {fileID: 963194225}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7647292bda61ab449b1771921811acf0, type: 3}
+  m_Script: {fileID: 11500000, guid: c63210590f8582147a21cd1b310ac7d5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  hybridShader: {fileID: 7200000, guid: f3e9652abcdab5c469e34a914156d4c4, type: 3}
+  hybridShader: {fileID: 7200000, guid: d397f7362fb23be43b85f1e87538b6aa, type: 3}
   lightPosition: {x: 0.5, y: 2, z: 3.8}
   lightIntensity: 150000
-  intensityClamp: 5000
   mouseHeightMM: 3.5
-  housingApertureRadius: 0.35
-  housingWallThickness: 0.15
+  showOptics: 1
+  showSensorHousing: 1
+  showLensFlange: 1
+  showRoughPatch: 1
   motion: 0
   mouseStartXZ: {x: 0, y: 0}
   motionAmplitude: {x: 1, y: 0}
   motionFrequencyHz: 0.25
+  autoDesignLens: 0
+  magnification: 1
+  manualFocalLengthMM: 1.15
+  manualLensToSensorMM: 2.2
+  lensDiameterMM: 1.2
+  enableLensVisuals: 1
+  refractiveIndex: 1.491
+  lensEdgeThicknessMM: 0.2
+  lensFlangeWidthMM: 0.4
+  useRealLens: 1
+  lensStatus: 'Out of focus: surface is not at the focus plane.'
+  focalLengthMM: 1.15
+  curvatureRadiusMM: 1.0220946
+  centerThicknessMM: 0.5892845
+  principalPlaneOffsetMM: 0.21834116
+  lensToSensorMM: 2.2
+  lensToSurfaceFocusMM: 2.4095237
+  focusErrorMM: -1.262126
+  fNumber: 0.95833325
+  fieldOfViewMM: {x: 2.6285713, y: 2.6285713}
   sensorSize: {x: 2.4, y: 2.4}
   sensorColor: {r: 0.05, g: 0.35, b: 0.45, a: 1}
+  showSensorImage: 1
+  sensorSamples: 64
+  sensorExposure: 2.5
+  sensorOpacity: 0.35
+  showGrid: 1
+  gridDisplayMode: 2
+  gridCells: {x: 36, y: 36}
+  gridLineWidth: 0.06
+  gridLineColor: {r: 0.45, g: 0.8, b: 0.9, a: 1}
+  borderWidth: 0.12
+  borderColor: {r: 0.85, g: 0.95, b: 1, a: 1}
+  patchCenter: {x: 0, y: -1, z: 0}
+  patchSize: 10
+  patchAmplitude: 0.25
+  patchNoiseFrequency: 3
+  patchLowColor: {r: 0.25, g: 0.18, b: 0.12, a: 1}
+  patchHighColor: {r: 0.85, g: 0.75, b: 0.6, a: 1}
+  intensityClamp: 5000
 --- !u!1 &1046584763
 GameObject:
   m_ObjectHideFlags: 0
